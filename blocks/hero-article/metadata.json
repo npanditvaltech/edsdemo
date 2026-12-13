@@ -1,0 +1,23 @@
+{
+  "variantName": "hero-article",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "large",
+    "structure": "image",
+    "purpose": "Opens the home page and every blog article with a full-bleed photo, categories, title and byline"
+  },
+  "contentPattern": {
+    "structure": "Row 1 = background image; row 2 = categories/eyebrow paragraph, H1 title, author byline or intro text and CTA links"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_574ebfc715de"
+  ],
+  "usage": "Opens the home page and every blog article with a full-bleed photo, categories, title and byline.",
+  "reuseGuidance": "Use for article and home page openers over a photo. Use hero-page for landing pages with intro + single CTA.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

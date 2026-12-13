@@ -1,0 +1,125 @@
+/*
+ * Accordion FAQ block
+ * Source: .faq-list / .faq-item / .faq-question / .faq-answer / .faq-icon
+ * Items toggle independently (multiple open), "+" rotates 45deg to "x".
+ */
+
+.accordion-faq {
+  color: var(--text-color);
+}
+
+.accordion-faq .accordion-faq-item {
+  margin-bottom: var(--space-sm);
+  border: 1px solid var(--color-gray-200);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.accordion-faq .accordion-faq-item:hover {
+  border-color: var(--color-amber);
+}
+
+main .accordion-faq button.accordion-faq-item-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+  padding: var(--space-md) var(--space-lg);
+  border: none;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+  font-family: inherit;
+  font-size: var(--body-font-size-l);
+  font-weight: 600;
+  line-height: normal;
+  letter-spacing: normal;
+  text-align: left;
+  text-transform: none;
+  white-space: normal;
+  color: inherit;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+main .accordion-faq button.accordion-faq-item-label:hover {
+  background-color: var(--color-gray-100);
+}
+
+/* item clips with overflow: hidden, so keep the focus ring inside the row */
+main .accordion-faq button.accordion-faq-item-label:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: calc(var(--focus-ring-offset) * -1);
+}
+
+/* source .faq-icon + .faq-icon:before { content: "+" } */
+.accordion-faq .accordion-faq-item-icon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  font-size: 20px;
+  line-height: 1;
+  color: var(--color-amber);
+}
+
+.accordion-faq .accordion-faq-item-icon::before {
+  content: '+';
+}
+
+.accordion-faq .accordion-faq-item.is-open .accordion-faq-item-icon {
+  transform: rotate(45deg);
+}
+
+/* answer panel: collapsed to 0 rows until the item is open */
+.accordion-faq .accordion-faq-item-panel {
+  display: grid;
+  grid-template-rows: 0fr;
+  visibility: hidden;
+}
+
+.accordion-faq .accordion-faq-item.is-open .accordion-faq-item-panel {
+  grid-template-rows: 1fr;
+  visibility: visible;
+}
+
+.accordion-faq .accordion-faq-item-body {
+  min-height: 0;
+  overflow: hidden;
+  padding: 0 var(--space-lg);
+  line-height: 1.7;
+  color: var(--color-gray-700);
+}
+
+.accordion-faq .accordion-faq-item.is-open .accordion-faq-item-body {
+  padding: var(--space-md) var(--space-lg);
+}
+
+.accordion-faq .accordion-faq-item-body p {
+  margin: 0 0 var(--space-md);
+}
+
+/* multi-paragraph answers: the last p margin supplies the bottom inset */
+.accordion-faq .accordion-faq-item.is-open .accordion-faq-item-body:has(p) {
+  padding-bottom: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .accordion-faq .accordion-faq-item-icon {
+    transition: transform 0.3s ease;
+  }
+
+  /* source .faq-answer: transition max-height .35s ease, padding .35s ease */
+  .accordion-faq .accordion-faq-item-panel {
+    transition:
+      grid-template-rows 0.35s ease,
+      visibility 0.35s;
+  }
+
+  .accordion-faq .accordion-faq-item-body {
+    transition: padding 0.35s ease;
+  }
+}

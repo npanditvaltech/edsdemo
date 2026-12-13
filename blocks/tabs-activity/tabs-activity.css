@@ -1,0 +1,260 @@
+/* tabs-activity (source .tab-container: .tab-menu of .tab-menu-link buttons + .tab-pane panels) */
+
+/* source .tab-menu: 2px top rule, 12px above the buttons (on the block so it frames the menu) */
+.tabs-activity {
+  border-top: 2px solid currentcolor;
+  padding-top: var(--space-sm);
+}
+
+/* scrolls when the tabs overflow; the 4px inline-start slack keeps glyph overhang (the J) unclipped */
+.tabs-activity .tabs-activity-list {
+  display: flex;
+  margin-inline-start: -4px;
+  padding-inline-start: 4px;
+  overflow-x: auto;
+}
+
+/* source .tab-menu-link: Syncopate 700, gray-300 when inactive, 4px underline slot */
+.tabs-activity .tabs-activity-tab {
+  flex: 0 0 auto;
+  margin: 0;
+  border: 0;
+  border-bottom: 4px solid transparent;
+  border-radius: 0;
+  padding: var(--space-xs) var(--space-lg) var(--space-xs) 0;
+  background: none;
+  color: var(--color-gray-300);
+  font-family: var(--heading-font-family);
+  font-size: var(--body-font-size-l);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.01em;
+  text-align: center;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+/* source .tab-menu-link.is-active: inherits the text color, amber underline */
+.tabs-activity .tabs-activity-tab[aria-selected='true'] {
+  border-bottom-color: var(--accent-color);
+  color: inherit;
+}
+
+/* the menu scrolls on small screens, so keep the focus ring inside it */
+.tabs-activity .tabs-activity-tab:focus-visible {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: calc(var(--focus-ring-width) * -1);
+}
+
+/* panels (source .tab-pane: 48px below the menu; switching is instant) */
+.tabs-activity .tabs-activity-panel {
+  padding-top: var(--space-2xl);
+}
+
+.tabs-activity .tabs-activity-panel[aria-hidden='true'] {
+  display: none;
+}
+
+/* article cards (source .grid-layout.desktop-3-column.grid-gap-md of a.article-card) */
+.tabs-activity .tabs-activity-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-md);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* source .article-card: white, 1px #ddd8cf border, 20px radius */
+.tabs-activity .tabs-activity-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  background-color: var(--color-white);
+  color: var(--text-color);
+}
+
+/* source .article-card-image img: 16 / 10, cover */
+.tabs-activity .tabs-activity-card-image {
+  line-height: 0;
+}
+
+.tabs-activity .tabs-activity-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* source .article-card-body */
+.tabs-activity .tabs-activity-card-body {
+  flex: 1;
+  padding: var(--space-xl) var(--space-md) var(--space-lg);
+}
+
+.tabs-activity .tabs-activity-card-body :is(p, h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+}
+
+/* source .article-card-meta .tag: amber pill */
+.tabs-activity .tabs-activity-card-body .tabs-activity-card-tag {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: var(--radius-full);
+  padding: 5px var(--space-xs) 3px;
+  background-color: var(--accent-color);
+  color: var(--color-white);
+  font-family: var(--heading-font-family);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: var(--line-height-normal);
+  letter-spacing: 0.05em;
+}
+
+/* source h3.h6-heading: Syncopate 700 14px / 1.1, 0.05em; 12px below the tag, 24px above the teaser */
+.tabs-activity .tabs-activity-card-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: var(--space-sm) 0 var(--space-lg);
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-xs);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+  letter-spacing: 0.05em;
+}
+
+.tabs-activity .tabs-activity-card-body :is(h1, h2, h3, h4, h5, h6) a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* source p.paragraph-sm.utility-text-secondary: 14px / 1.3, gray-500 */
+.tabs-activity .tabs-activity-card-body p:not(.tabs-activity-card-tag) {
+  color: var(--text-secondary-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-s);
+  line-height: var(--line-height-snug);
+}
+
+/* no tag / no teaser: drop the title spacing */
+.tabs-activity .tabs-activity-card-body:not(:has(.tabs-activity-card-tag)) :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 0;
+}
+
+.tabs-activity .tabs-activity-card-body:not(:has(p:not(.tabs-activity-card-tag))) :is(h1, h2, h3, h4, h5, h6) {
+  margin-bottom: 0;
+}
+
+/* source: the whole card is the link */
+.tabs-activity .tabs-activity-card-linked .tabs-activity-card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* source .article-card:hover: cream fill, soft shadow, darker border */
+.tabs-activity .tabs-activity-card-linked:hover {
+  border-color: var(--color-gray-300);
+  background-color: var(--color-cream);
+  box-shadow: 0 4px 20px 0 rgb(0 0 0 / 8%);
+}
+
+/* source .article-card:focus-visible: outline on the card */
+.tabs-activity .tabs-activity-card-linked .tabs-activity-card-link:focus-visible {
+  outline: none;
+}
+
+.tabs-activity .tabs-activity-card-linked:has(.tabs-activity-card-link:focus-visible) {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .tabs-activity .tabs-activity-card {
+    transition:
+      background-color var(--transition-fast),
+      box-shadow var(--transition-fast);
+  }
+}
+
+/* team profile (source .tab-pane--padded .team-profile-row: portrait + name beside the bio) */
+.tabs-activity .tabs-activity-panel-profile {
+  padding-top: var(--space-xl);
+}
+
+.tabs-activity .tabs-activity-profile {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+}
+
+.tabs-activity .tabs-activity-profile-intro {
+  padding-left: var(--space-md);
+}
+
+/* source .profile-circle: 128px round portrait, 3px amber ring */
+.tabs-activity .tabs-activity-profile-image {
+  box-sizing: border-box;
+  width: 128px;
+  height: 128px;
+  overflow: hidden;
+  border: 3px solid var(--accent-color);
+  border-radius: 50%;
+  line-height: 0;
+}
+
+.tabs-activity .tabs-activity-profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* source p.h5-heading.profile-name: Syncopate 700 20px, 16px below the portrait */
+.tabs-activity .tabs-activity-profile-intro .tabs-activity-profile-name {
+  margin: var(--space-md) 0 0;
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-s);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+}
+
+/* source p.paragraph-sm.utility-text-secondary */
+.tabs-activity .tabs-activity-profile-intro .tabs-activity-profile-role {
+  margin: var(--space-xs) 0 0;
+  color: var(--text-secondary-color);
+  font-size: var(--body-font-size-s);
+  line-height: var(--line-height-snug);
+}
+
+/* source .team-profile-bio p.paragraph-lg.utility-text-secondary: 18px / 1.6 */
+.tabs-activity .tabs-activity-profile-bio {
+  max-width: var(--content-narrow-width);
+  color: var(--text-secondary-color);
+  font-size: var(--body-font-size-l);
+  line-height: var(--line-height-normal);
+}
+
+/* source desktop .tab-menu-link: 20px, 32px apart */
+@media (width > 768px) {
+  .tabs-activity .tabs-activity-tab {
+    padding-right: var(--space-xl);
+    font-size: var(--heading-font-size-s);
+  }
+}
+
+@media (width >= 900px) {
+  .tabs-activity .tabs-activity-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* source: portrait column 16px inset + 160px, bio 32px to its right */
+  .tabs-activity .tabs-activity-profile {
+    grid-template-columns: 176px minmax(0, 1fr);
+    gap: var(--space-xl);
+  }
+}

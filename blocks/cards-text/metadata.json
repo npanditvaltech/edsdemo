@@ -1,0 +1,23 @@
+{
+  "variantName": "cards-text",
+  "baseBlock": "cards",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text",
+    "purpose": "Text-only value or principle boxes in a grid (about, destinations, gear, sustainability)"
+  },
+  "contentPattern": {
+    "structure": "One row per card: heading + body text, no images. Extra cells in a row are merged into one card"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_a8d095b38311"
+  ],
+  "usage": "Text-only value or principle boxes in a grid (about, destinations, gear, sustainability).",
+  "reuseGuidance": "Use for text-only boxes; use cards-story when cards have images and links.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

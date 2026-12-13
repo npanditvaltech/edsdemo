@@ -1,0 +1,23 @@
+{
+  "variantName": "columns-sidebar",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "heading + list + text",
+    "purpose": "Blog article kit lists beside a pull quote (all blog article pages)"
+  },
+  "contentPattern": {
+    "structure": "One row: cell 1 = heading + bulleted list (narrow aside), cell 2 = pull quote with a trailing \"— Name\" attribution paragraph (wide main column)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f21277a73825"
+  ],
+  "usage": "Blog article kit lists beside a pull quote (all blog article pages).",
+  "reuseGuidance": "Use for a narrow list/aside next to a wider quote or text column.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

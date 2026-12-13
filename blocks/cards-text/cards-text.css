@@ -1,0 +1,58 @@
+/* cards-text: text-only value cards (source .grid-layout.desktop-3-column.grid-gap-lg > .card.card-body) */
+.cards-text .cards-text-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+/* source .card */
+.cards-text .cards-text-card {
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  background: var(--color-white);
+}
+
+/* source .card-body */
+.cards-text .cards-text-card-body {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  padding: var(--space-lg);
+}
+
+/* source h3.h4-heading: 24px at every width */
+.cards-text .cards-text-card-body h3 {
+  margin: 0 0 var(--space-sm);
+  font-size: var(--heading-font-size-m);
+  line-height: var(--line-height-tight);
+}
+
+/* source p.paragraph-lg.utility-text-secondary */
+.cards-text .cards-text-card-body p {
+  margin: 0 0 var(--space-md);
+  color: var(--text-secondary-color);
+  font-size: var(--body-font-size-l);
+  line-height: var(--line-height-normal);
+}
+
+/* source .inverse-section .card */
+main > .section.dark .cards-text .cards-text-card {
+  border-color: rgb(255 255 255 / 12%);
+  background: rgb(255 255 255 / 6%);
+  color: var(--inverse-text-color);
+}
+
+main > .section.dark .cards-text .cards-text-card-body p {
+  color: var(--inverse-secondary-color);
+}
+
+/* source breakpoint: 3 columns above 768px */
+@media (width > 768px) {
+  .cards-text .cards-text-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}

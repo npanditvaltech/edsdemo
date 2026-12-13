@@ -1,0 +1,29 @@
+{
+  "variantName": "columns-header",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "",
+    "purpose": "Horizontal strips: section heading with media or link, keyword ticker strips, CTA button rows and three-photo strips (home, about, basecamp, blog articles)"
+  },
+  "contentPattern": {
+    "structure": "One row of side-by-side cells: heading/text cells, image-only cells, or short items (ticker words, buttons). The \"alt\" option centers the cells as an inline group (button row or photo strip)"
+  },
+  "options": [
+    {
+      "class": "alt",
+      "label": "Alt"
+    }
+  ],
+  "memberVariantIds": [
+    "v_a7c9a0a51a8a",
+    "v_0b25b81b10e5"
+  ],
+  "usage": "Horizontal strips: section heading with media or link, keyword ticker strips, CTA button rows and three-photo strips (home, about, basecamp, blog articles).",
+  "reuseGuidance": "Use the default for a heading strip or text beside media; use \"alt\" for a centered row of buttons or photos.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

@@ -1,0 +1,23 @@
+{
+  "variantName": "hero-page",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "image + text + heading + link",
+    "purpose": "Opens landing pages (about, adventures, community, field notes, gear, sustainability) with background photo, eyebrow, title, intro and CTA"
+  },
+  "contentPattern": {
+    "structure": "Row 1 = background image; row 2 = eyebrow paragraph, H1 title, intro paragraph and CTA link"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_e3f92ab9d897"
+  ],
+  "usage": "Opens landing pages (about, adventures, community, field notes, gear, sustainability) with background photo, eyebrow, title, intro and CTA.",
+  "reuseGuidance": "Use for landing page openers. Use hero-article for article pages with bylines.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

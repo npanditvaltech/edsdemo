@@ -1,0 +1,23 @@
+{
+  "variantName": "accordion-faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": false,
+    "imagePattern": "noimg",
+    "structure": "button",
+    "purpose": "FAQ lists of expandable questions and answers (FAQ page, basecamp, community, home)"
+  },
+  "contentPattern": {
+    "structure": "One row per FAQ item: cell 1 = question (text), cell 2 = answer (rich text). Rendered as toggle buttons (aria-expanded) that open answer panels independently, with a +/x icon"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_88538a6be52c"
+  ],
+  "usage": "FAQ lists of expandable questions and answers (FAQ page, basecamp, community, home).",
+  "reuseGuidance": "Use for any question/answer list. Use tabs-activity instead when content switches by category.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}
