@@ -1,0 +1,23 @@
+{
+  "variantName": "columns-steps",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "heading + text",
+    "purpose": "Numbered editorial principles or process steps (home, adventures, community, expeditions, gear, sustainability)"
+  },
+  "contentPattern": {
+    "structure": "One row per step: cell 1 = step number (e.g. 01), cell 2 = step title (heading) + text. Single-cell rows get an auto-generated number"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_01d0a945b96d"
+  ],
+  "usage": "Numbered editorial principles or process steps (home, adventures, community, expeditions, gear, sustainability).",
+  "reuseGuidance": "Use for numbered sequences; use accordion-faq when items should collapse.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

@@ -1,0 +1,23 @@
+{
+  "variantName": "tabs-activity",
+  "baseBlock": "tabs",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "minimal",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "button",
+    "purpose": "Activity category tab bars (climbing, water, cycling, hiking) switching content (home, about, adventures, basecamp, expeditions, gear)"
+  },
+  "contentPattern": {
+    "structure": "One row per tab: cell 1 = tab label (activity name), cell 2 = panel content. A panel that holds only a link to a /fragments/ path is replaced by that fragment (for panels containing blocks)"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_9e58a45974c2"
+  ],
+  "usage": "Activity category tab bars (climbing, water, cycling, hiking) switching content (home, about, adventures, basecamp, expeditions, gear).",
+  "reuseGuidance": "Use when content switches by category. Put complex panel content (cards, columns) in a fragment and link it in the panel cell.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

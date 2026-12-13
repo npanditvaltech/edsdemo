@@ -1,0 +1,23 @@
+{
+  "variantName": "columns-featured",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": {
+    "colorScheme": "light",
+    "density": "moderate",
+    "hasGrid": true,
+    "imagePattern": "noimg",
+    "structure": "image + text + heading + link",
+    "purpose": "A single featured article/essay teaser with image beside tag, headline, intro and button (home, about, adventures, field notes)"
+  },
+  "contentPattern": {
+    "structure": "One row: cell 1 = image, cell 2 = tag paragraph, heading, intro text, CTA link. Cell order may be swapped"
+  },
+  "options": [],
+  "memberVariantIds": [
+    "v_f431ca6c0b25"
+  ],
+  "usage": "A single featured article/essay teaser with image beside tag, headline, intro and button (home, about, adventures, field notes).",
+  "reuseGuidance": "Use to promote one item with image + copy side by side. Use hero-page for a full-bleed background photo.",
+  "sourceUrl": "https://wknd-adventures.com/"
+}

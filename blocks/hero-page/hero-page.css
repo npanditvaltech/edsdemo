@@ -1,0 +1,130 @@
+/* hero-page: full-bleed background photo, dark overlay, centred content column
+ * (source section.hero-section.hero-section--full) */
+
+main > .section > .hero-page-wrapper {
+  max-width: none;
+  padding: 0;
+}
+
+.hero-page {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 65vh;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--text-color);
+}
+
+.hero-page .hero-page-media {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.hero-page .hero-page-media picture,
+.hero-page .hero-page-media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* overlay (source .hero-bg .overlay; opacity estimated from the source screenshots) */
+.hero-page .hero-page-media::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgb(0 0 0 / 30%), rgb(0 0 0 / 70%));
+}
+
+/* source .container.hero-content: 1200px column, 16px / 24px side padding */
+.hero-page .hero-page-content {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: var(--content-max-width);
+  margin: 0 auto;
+  padding: var(--space-2xl) var(--content-padding);
+}
+
+/* source .hero-content-inner */
+.hero-page .hero-page-content > * {
+  max-width: 832px;
+}
+
+/* eyebrow tag (source p.tag) */
+.hero-page .hero-page-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  margin: 0;
+  border-radius: var(--radius-full);
+  padding: 5px var(--space-xs) 3px;
+  background-color: var(--accent-color);
+  color: var(--color-white);
+  font-family: var(--heading-font-family);
+  font-size: 10.4px;
+  font-weight: 600;
+  line-height: var(--line-height-normal);
+  letter-spacing: 0.05em;
+}
+
+.hero-page h1 {
+  margin: var(--space-md) 0 var(--space-lg);
+  color: var(--color-white);
+  font-size: var(--heading-font-size-xxl);
+  line-height: var(--line-height-tight);
+  letter-spacing: -0.02em;
+}
+
+/* lead (source p.paragraph-xl.hero-lead) */
+.hero-page .hero-page-content p:not(.hero-page-eyebrow, .button-wrapper) {
+  max-width: 608px;
+  margin: 0 0 var(--space-lg);
+  color: var(--inverse-body-color);
+  font-size: var(--body-font-size-xl);
+  line-height: var(--line-height-normal);
+}
+
+/* CTA row (source .button-group) */
+.hero-page .hero-page-actions {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-md);
+}
+
+main .hero-page .hero-page-actions p.button-wrapper {
+  margin: 0;
+}
+
+/* primary on the dark hero is white with the amber offset shadow (source .hero-section a.button) */
+main .hero-page a.button.primary:any-link {
+  --btn-bg: var(--color-white);
+  --btn-border: var(--color-white);
+  --btn-color: var(--color-black);
+  --btn-shadow: var(--color-amber);
+}
+
+/* ghost CTA inverted for the dark background */
+main .hero-page a.button.secondary:any-link {
+  --btn-bg: transparent;
+  --btn-border: var(--color-white);
+  --btn-color: var(--color-white);
+  --btn-shadow: var(--color-amber);
+}
+
+main .hero-page a.button.secondary:hover {
+  --btn-bg: var(--color-white);
+  --btn-color: var(--color-black);
+}
+
+/* focus ring stays visible on the dark photo */
+.hero-page a:focus-visible {
+  outline-color: var(--color-white);
+}
+
+@media (width > 768px) {
+  .hero-page .hero-page-actions {
+    flex-flow: row wrap;
+    align-items: flex-start;
+  }
+}

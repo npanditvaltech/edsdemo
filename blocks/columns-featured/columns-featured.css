@@ -1,0 +1,91 @@
+/* source .featured-article: image | content (tag, h2, intro, footer button) */
+.columns-featured .columns-featured-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xl);
+}
+
+.columns-featured .columns-featured-row + .columns-featured-row {
+  margin-top: var(--space-2xl);
+}
+
+.columns-featured .columns-featured-media {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-lg);
+  line-height: 0;
+}
+
+.columns-featured .columns-featured-media picture {
+  display: block;
+}
+
+.columns-featured .columns-featured-media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+/* source p.tag */
+.columns-featured .columns-featured-tag {
+  display: inline-flex;
+  align-items: center;
+  margin: 0 0 var(--space-sm);
+  border-radius: var(--radius-full);
+  padding: 5px var(--space-xs) 3px;
+  background-color: var(--accent-color);
+  color: var(--color-white);
+  font-family: var(--heading-font-family);
+  font-size: 0.65rem;
+  font-weight: 600;
+  line-height: var(--line-height-normal);
+  letter-spacing: 0.05em;
+}
+
+/* source h2.h2-heading */
+.columns-featured .columns-featured-content :is(h1, h2, h3) {
+  margin: var(--space-md) 0 var(--space-sm);
+  color: var(--text-color);
+}
+
+/* source h2 has no top margin when no tag paragraph sits above it */
+.columns-featured .columns-featured-content:not(:has(.columns-featured-tag)) :is(h1, h2, h3) {
+  margin-top: 0;
+}
+
+/* source p.paragraph-lg.utility-text-secondary */
+.columns-featured .columns-featured-content p:not(.columns-featured-tag, .button-wrapper) {
+  margin: 0 0 var(--space-md);
+  color: var(--text-secondary-color);
+  font-size: var(--body-font-size-l);
+  line-height: var(--line-height-normal);
+}
+
+/* source .featured-article-footer: divider line, 12px above the button */
+main .columns-featured p.button-wrapper {
+  display: flex;
+  margin: 0;
+  border-top: 1px solid var(--border-color);
+  padding-top: var(--space-sm);
+}
+
+@media (width > 768px) {
+  .columns-featured .columns-featured-row {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: stretch;
+  }
+
+  /* image fills the row height set by the content column */
+  .columns-featured .columns-featured-media img {
+    position: absolute;
+    inset: 0;
+    height: 100%;
+    aspect-ratio: auto;
+  }
+
+  main .columns-featured p.button-wrapper {
+    justify-content: flex-end;
+  }
+}

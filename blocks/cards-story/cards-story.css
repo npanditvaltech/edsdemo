@@ -1,0 +1,145 @@
+/* cards-story (source a.article-card in .grid-layout.desktop-3-column.grid-gap-lg) */
+.cards-story ul:has(> .cards-story-card) {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-lg);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--text-color);
+}
+
+/* card (source .article-card: white, 1px #ddd8cf border, 20px radius) */
+.cards-story .cards-story-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-card);
+  background-color: var(--color-white);
+}
+
+/* source img: 16 / 10, object-fit cover (366x229 desktop, 341x213 mobile) */
+.cards-story .cards-story-card-image {
+  line-height: 0;
+}
+
+.cards-story .cards-story-card-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+/* body (source .article-card-body) */
+.cards-story .cards-story-card-body {
+  flex: 1;
+  padding: 32px var(--space-md) var(--space-lg);
+}
+
+.cards-story .cards-story-card-body :is(p, h1, h2, h3, h4, h5, h6) {
+  margin: 0;
+}
+
+/* tag (source .article-card-meta .tag: amber pill, Syncopate) */
+.cards-story .cards-story-card-body .cards-story-card-tag {
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  border-radius: var(--radius-full);
+  padding: 5px var(--space-xs) 3px;
+  background-color: var(--accent-color);
+  color: var(--color-white);
+  font-family: var(--heading-font-family);
+  font-size: 0.65rem;
+  font-weight: 700;
+  line-height: var(--line-height-normal);
+  letter-spacing: 0.05em;
+}
+
+/* title (source h3.h5-heading: Syncopate 700 20px / 22px) */
+.cards-story .cards-story-card-body :is(h1, h2, h3, h4, h5, h6) {
+  margin: var(--space-lg) 0 23px;
+  color: var(--text-color);
+  font-family: var(--heading-font-family);
+  font-size: var(--heading-font-size-s);
+  font-weight: 700;
+  line-height: var(--line-height-tight);
+}
+
+.cards-story .cards-story-card-body :is(h1, h2, h3, h4, h5, h6) a:any-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+/* teaser (source p.paragraph-sm.utility-text-secondary: 14px / 18.2px, #7a8a80) */
+.cards-story .cards-story-card-body p:not(.cards-story-card-tag) {
+  color: var(--text-secondary-color);
+  font-family: var(--body-font-family);
+  font-size: var(--body-font-size-s);
+  line-height: var(--line-height-snug);
+}
+
+/* no tag / no teaser: drop the title spacing (WYSIWYG-safe, no :first-child on editable elements) */
+.cards-story .cards-story-card-body:not(:has(.cards-story-card-tag)) :is(h1, h2, h3, h4, h5, h6) {
+  margin-top: 0;
+}
+
+.cards-story .cards-story-card-body:not(:has(p:not(.cards-story-card-tag))) :is(h1, h2, h3, h4, h5, h6) {
+  margin-bottom: 0;
+}
+
+/* stretch the single card link over the whole card (source: the whole card is the link) */
+.cards-story .cards-story-card-linked .cards-story-card-link::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* hover (source .article-card:hover: cream fill, soft shadow, darker border) */
+.cards-story .cards-story-card-linked:hover {
+  border-color: var(--color-gray-300);
+  background-color: var(--color-cream);
+  box-shadow: 0 4px 20px 0 rgb(0 0 0 / 8%);
+}
+
+/* focus (source .article-card:focus-visible: 2px solid outline on the card) */
+.cards-story .cards-story-card-linked .cards-story-card-link:focus-visible {
+  outline: none;
+}
+
+.cards-story .cards-story-card-linked:has(.cards-story-card-link:focus-visible) {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: var(--focus-ring-offset);
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .cards-story .cards-story-card {
+    transition:
+      background-color var(--transition-fast),
+      box-shadow var(--transition-fast);
+  }
+}
+
+/* light: same white cards on a warm-beige section; image-less link cards keep the body padding */
+.cards-story.light .cards-story-card {
+  background-color: var(--color-white);
+}
+
+.cards-story.light .cards-story-card-linked:hover {
+  background-color: var(--color-cream);
+}
+
+@media (width >= 900px) {
+  .cards-story ul:has(> .cards-story-card) {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* light link cards without images ("Going further?") sit in a 2-column grid */
+  .cards-story.light ul:has(> .cards-story-card):not(:has(.cards-story-card-image)) {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
