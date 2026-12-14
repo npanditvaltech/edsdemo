@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/yosemite-rock-climbing.html",
+  "path": "blog/yosemite-rock-climbing",
+  "timestamp": "2026-12-13T16:14:02.967Z",
+  "title": "First Light on the Valley — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

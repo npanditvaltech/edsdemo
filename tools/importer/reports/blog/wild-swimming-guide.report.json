@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/wild-swimming-guide.html",
+  "path": "blog/wild-swimming-guide",
+  "timestamp": "2026-12-13T16:14:55.777Z",
+  "title": "Reading a River: The Wild Swimming Guide — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

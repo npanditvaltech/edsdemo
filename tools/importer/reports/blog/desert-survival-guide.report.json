@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/desert-survival-guide.html",
+  "path": "blog/desert-survival-guide",
+  "timestamp": "2026-12-13T16:14:21.626Z",
+  "title": "48 Hours in the Sonoran: A Field Guide — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

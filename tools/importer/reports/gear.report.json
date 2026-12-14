@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/gear.html",
+  "path": "gear",
+  "timestamp": "2026-12-13T16:15:19.293Z",
+  "title": "Gear — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-page",
+    "columns-featured",
+    "tabs-activity",
+    "cards-text",
+    "columns-steps"
+  ],
+  "importScript": "fb1a1ae296fd"
+}
