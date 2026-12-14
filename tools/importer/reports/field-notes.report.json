@@ -1,0 +1,14 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/field-notes.html",
+  "path": "field-notes",
+  "timestamp": "2026-12-13T16:15:15.604Z",
+  "title": "Field Notes — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-page",
+    "columns-featured",
+    "cards-story"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/faq.html",
+  "path": "faq",
+  "timestamp": "2026-12-13T16:13:58.160Z",
+  "title": "FAQ — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "cards-story",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "accordion-faq",
+    "hero-page"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

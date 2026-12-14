@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/expeditions.html",
+  "path": "expeditions",
+  "timestamp": "2026-12-13T16:15:10.376Z",
+  "title": "Expeditions — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "tabs-activity",
+    "cards-story",
+    "hero-page",
+    "columns-steps",
+    "columns-steps"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/about.html",
+  "path": "about",
+  "timestamp": "2026-12-13T16:13:42.624Z",
+  "title": "About — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-page",
+    "tabs-activity",
+    "cards-story",
+    "cards-text",
+    "columns-header"
+  ],
+  "importScript": "fb1a1ae296fd"
+}
