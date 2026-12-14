@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/winter-mountaineering.html",
+  "path": "blog/winter-mountaineering",
+  "timestamp": "2026-12-13T16:14:08.193Z",
+  "title": "Why Cold Routes Demand Warm Minds — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

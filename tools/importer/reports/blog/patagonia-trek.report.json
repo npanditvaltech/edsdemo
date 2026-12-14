@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/patagonia-trek.html",
+  "path": "blog/patagonia-trek",
+  "timestamp": "2026-12-13T16:14:37.546Z",
+  "title": "W Circuit: 9 Days, 115 km — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

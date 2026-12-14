@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/blog/kayaking-norway.html",
+  "path": "blog/kayaking-norway",
+  "timestamp": "2026-12-13T16:14:26.718Z",
+  "title": "Lofoten Islands: Arctic Surfing at the Top of the World — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "hero-article",
+    "cards-story",
+    "columns-header",
+    "columns-sidebar"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

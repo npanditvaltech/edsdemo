@@ -1,0 +1,16 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/destinations.html",
+  "path": "destinations",
+  "timestamp": "2026-12-13T16:15:05.601Z",
+  "title": "Destinations — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "columns-featured",
+    "cards-story",
+    "cards-story",
+    "cards-text",
+    "hero-page"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

@@ -1,0 +1,15 @@
+{
+  "status": "success",
+  "url": "https://wknd-adventures.com/basecamp.html",
+  "path": "basecamp",
+  "timestamp": "2026-12-13T16:14:17.706Z",
+  "title": "Basecamp — WKND Adventures",
+  "template": "content-page",
+  "blocks": [
+    "tabs-activity",
+    "columns-header",
+    "accordion-faq",
+    "hero-page"
+  ],
+  "importScript": "fb1a1ae296fd"
+}

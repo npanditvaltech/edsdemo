@@ -1,0 +1,11 @@
+{
+  "type": "da",
+  "sites": {
+    "edsdemo": {
+      "previewOrg": "npanditvaltech",
+      "previewSite": "edsdemo",
+      "contentHostUrl": "https://content.da.live/npanditvaltech/edsdemo/",
+      "libraryUrl": "https://main--sta-boilerplate--aemdemos.aem.page/tools/sidekick/library.json"
+    }
+  }
+}
