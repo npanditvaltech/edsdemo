@@ -30,12 +30,12 @@ main > .section > .hero-page-wrapper {
   object-fit: cover;
 }
 
-/* overlay (source .hero-bg .overlay; opacity estimated from the source screenshots) */
+/* overlay (source .hero-bg .overlay): darkest at the bottom */
 .hero-page .hero-page-media::after {
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(180deg, rgb(0 0 0 / 30%), rgb(0 0 0 / 70%));
+  background: linear-gradient(0deg, rgb(0 0 0 / 75%) 0%, rgb(0 0 0 / 45%) 40%, rgb(0 0 0 / 25%) 100%);
 }
 
 /* source .container.hero-content: 1200px column, 16px / 24px side padding */
@@ -104,16 +104,18 @@ main .hero-page a.button.primary:any-link {
   --btn-shadow: var(--color-amber);
 }
 
-/* ghost CTA inverted for the dark background */
+/* ghost CTA on the dark photo (source .hero-section .button--ghost): 50% white outline,
+ * dark offset shadow; hover fills amber with dark text */
 main .hero-page a.button.secondary:any-link {
   --btn-bg: transparent;
-  --btn-border: var(--color-white);
+  --btn-border: rgb(255 255 255 / 50%);
   --btn-color: var(--color-white);
-  --btn-shadow: var(--color-amber);
+  --btn-shadow: var(--color-black);
 }
 
 main .hero-page a.button.secondary:hover {
-  --btn-bg: var(--color-white);
+  --btn-bg: var(--color-amber);
+  --btn-border: var(--color-amber);
   --btn-color: var(--color-black);
 }
 
